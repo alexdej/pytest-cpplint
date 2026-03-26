@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pytest-cpplint"
 version = "0.1.0"
-description = "A pytest plugin that runs cpplint static analysis on C/C++ source files"
+description = "A pytest plugin that runs cpplint style checking on C/C++ source files"
 readme = "README.md"
 license = {file = "LICENSE"}
 authors = [
